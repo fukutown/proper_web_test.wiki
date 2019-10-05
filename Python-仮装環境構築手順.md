@@ -7,5 +7,5 @@ python -m venv python
 
 cd python
 
-pip install ....
+pip install -r requirements.txt
 ```
