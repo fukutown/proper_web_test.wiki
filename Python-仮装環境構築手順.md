@@ -7,5 +7,7 @@ python -m venv python
 
 cd python
 
+source bin/activate
+
 pip install -r requirements.txt
 ```
